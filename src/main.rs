@@ -27,7 +27,7 @@ use ui::Command;
 fn main() {
     prepare_working_dir();
     // 调试构建保留控制台便于排障；发布构建是纯 GUI（无黑框）
-    dhrust::logs::init_console_and_file(
+    dhrust::logs::bridge::init(
         "Log",
         cfg!(debug_assertions),
         dhrust::logs::level_from_env(),
