@@ -1,6 +1,6 @@
 [package]
 name = "pek-rwindows"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 description = "Pek 启动器：常驻托盘的 Windows 应用搜索（开始菜单搜索失灵时的替代品）"
 authors = ["湖北登灏科技有限公司 <dingchuan@deng-hao.com>"]
